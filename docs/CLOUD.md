@@ -12,4 +12,4 @@ Retify Cloud is accepting [preorders](https://retifyos.org/pricing/#cloud). Host
 
 Choose a plan, workload and contact email. Save the code shown after submission and use [Track order](https://retifyos.org/pricing/#track) to check the request. The team will confirm scope, start date and price before invoicing. No automatic billing. Budget separately for model usage, RPC and network fees.
 
-For subscription issues, contact [@YangDeep on Telegram](https://t.me/YangDeep). Never send keys, recovery phrases, login tokens or API secrets. Robinhood Chain support covers public reads only and does not change the payment network.
+For subscription issues, contact [contact@retifyos.org](mailto:contact@retifyos.org). Never send keys, recovery phrases, login tokens or API secrets. Robinhood Chain support covers public reads only and does not change the payment network.

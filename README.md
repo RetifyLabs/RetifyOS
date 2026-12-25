@@ -1,22 +1,45 @@
-<div align="center">
+[![Retify Labs • AI agents and onchain tools](docs/retify-labs.jpg)](https://github.com/RetifyLabs)
 
 # RetifyOS
 
-**An open-source runtime for AI agents on Solana and Robinhood Chain**
+**An open-source runtime for AI agents with durable memory, scoped tools and isolated signing.**
 
-[Website](https://retifyos.org/) · [Try the console](https://retifyos.org/console/?embed) · [Inspect Robinhood Chain](https://retifyos.org/console/?embed#/networks) · [Preorder Cloud](https://retifyos.org/pricing/#cloud)
+[Try the console](https://retifyos.org/console/?embed) · [Quick start](#preview-with-docker) · [Documentation](docs/INDEX.md) · [Website](https://retifyos.org/) · [X](https://x.com/RetifyOS)
 
-[![MIT license](https://img.shields.io/badge/license-MIT-b6ff36?style=flat-square)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-22%2B-111611?style=flat-square)](#installation)
-[![Robinhood Chain](https://img.shields.io/badge/Robinhood%20Chain-read%20only-b6ff36?style=flat-square)](docs/ROBINHOOD.md)
+An agent proposes a Solana swap. You can inspect the quote, simulation and policy checks before approving the exact transaction. If the server restarts, the run history survives. If the transaction expires, the signer requires a fresh authorization.
 
-</div>
+![RetifyOS Control showing sample Solana positions and the Robinhood Chain reader](docs/media/console.gif)
 
-RetifyOS gives an agent persistent memory, scheduled jobs and tools with explicit permissions. Inspect a transaction, see which policy checks ran and decide what the agent may do next.
+**Try it without a wallet.** Open [Networks](https://retifyos.org/console/?embed#/networks), choose **Testnet**, then select **Check network**. The public console reads Robinhood Chain data on demand. Solana positions in the demo are simulated.
 
-![RetifyOS Control showing the Robinhood Chain reader and a sample Solana overview](docs/media/console.gif)
+## Preview with Docker
 
-The public console uses **sample Solana positions**. The Networks view queries **public Robinhood Chain data** on demand. The images above are snapshots, not current market data. [Solana screenshot](docs/media/rh-overview.jpg) · [Robinhood screenshot](docs/media/rh-network.jpg)
+Use Docker Compose v2 and a POSIX shell. Review the checkout before running the preview.
+
+```sh
+git clone https://github.com/RetifyLabs/RetifyOS.git
+cd RetifyOS
+sh preview.sh
+```
+
+Open [localhost:8787](http://127.0.0.1:8787/) and sign in with the temporary token printed in your terminal. Keep it private. The preview starts in read-only mode with Robinhood testnet enabled and no signer.
+
+To stop it, run `RETIFY_PREVIEW_TOKEN=unused docker compose -f compose.preview.yaml down`. The data volume persists. Starting the preview again rotates the login token.
+
+Prefer Node.js? [Build from source](#installation) and [configure a local testnet session](#quick-start).
+
+## Core pillars
+
+| Capability | How it works |
+| --- | --- |
+| **Scoped execution** | The host checks tool permissions, simulates transactions and applies policy. A separate signer verifies each authorization. |
+| **Model choice** | Route requests to hosted or local OpenAI-compatible models without changing the tool definitions. |
+| **Durable work** | SQLite stores sessions, jobs and events so a worker can recover after a restart. |
+| **MCP tools** | Expose tools over MCP with explicit input schemas and capability checks. |
+
+## Our mission
+
+We build tools that let developers trace an agent's decisions, limit what it can do and recover its work after an interruption.
 
 ## Choose a network
 
@@ -38,33 +61,13 @@ Try **Networks → Testnet → Check network** without a wallet. To enable the a
 
 [Compare plans](docs/CLOUD.md) · [Architecture](#architecture) · [Configuration](#configuration) · [Console](#operator-console) · [Security](SECURITY.md) · [Contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
 
-## Preview with Docker
-
-From a trusted checkout, run the following command with Docker Compose v2 and a POSIX shell.
-
-```sh
-sh preview.sh
-```
-
-Open [the local console](http://127.0.0.1:8787/) and sign in with the temporary token printed in your terminal. Keep it private. The preview starts a read-only service, with Robinhood testnet enabled and no signer. Stop it with `RETIFY_PREVIEW_TOKEN=unused docker compose -f compose.preview.yaml down`. The preview volume persists. Running the script again rotates the token. The separate production Compose configuration is documented in the [runbook](docs/TRADING.md).
-
 > **Important — Live trading.** RetifyOS supports funded Solana mainnet-beta execution through an isolated, policy-constrained signer. Live mode is triple-opt-in and is not safe by default: verify the build, audit the signer policy and every program ID it allows, use a dedicated minimally funded wallet, and follow the [trading runbook](docs/TRADING.md). Passing tests is not a security audit.
-
----
-
-## Why RetifyOS Exists
-
-Most agent runtimes are a prompt wrapped around an API client. That is fine for a demo. It is a bad place to put capital, and a fragile place to put anything an agent is meant to keep doing unattended.
-
-An autonomous agent needs infrastructure it does not have to trust its own model to provide: somewhere to remember, a bounded way to act, a way to coordinate with people and other systems, a way to recover after a crash, and a way to prove what it did. If that infrastructure lives inside the model's trust domain, every prompt injection is a privilege escalation.
-
-RetifyOS is that infrastructure. It treats the model as an untrusted planner and keeps the deterministic parts — policy, persistence, simulation, approvals, signing — in the host. The result is an agent runtime that can stay online, recover after a restart, process events, and explain what it wants to do without becoming the custodian of the wallet it is meant to protect.
 
 ---
 
 ## Overview
 
-RetifyOS is one package with a small, explicit production dependency set. The composition root wires an application from independent stores and ports; the CLI, the HTTP server, the worker, and the Telegram runner are thin entrypoints over that same application.
+RetifyOS is one package with a small, explicit production dependency set. The composition root wires an application from independent stores and ports; the CLI, the HTTP server, the worker, and the optional messaging runner are thin entrypoints over that same application.
 
 The shipped runtime provides:
 
@@ -77,7 +80,7 @@ The shipped runtime provides:
 | **Market data & risk** | Cluster reads, Jupiter quoting, exact rational OHLCV aggregation, and exposure/concentration/drawdown/liquidity checks |
 | **Control plane** | A deterministic policy kernel, durable input-leg reservations, exact-transaction approvals, simulation against a pinned recent blockhash, and one-time authorization envelopes |
 | **Isolated signer** | Signer and broadcaster run in a separate process, outside the API/model process |
-| **Interfaces** | An authenticated Fastify API with resumable SSE, a local/remote CLI, and a Telegram long-poll adapter |
+| **Interfaces** | An authenticated Fastify API with resumable SSE, a local/remote CLI, and an optional long-poll adapter |
 
 ---
 
@@ -93,7 +96,7 @@ RetifyOS separates intelligence from execution. The conceptual layer, mapped to 
 | **Memory** | Implemented | `src/cognition/` — durable memory, skills, sessions, FTS search, context compression |
 | **Workers** | Implemented | `src/autonomy/` — job queue, cron schedules, leases, event bus, delegation |
 | **Indexing** | Partial | `src/data/` aggregates market tape and OHLCV; there is no general launchpad/chain indexer in this repo |
-| **Messaging** | Implemented | `src/gateway/channels/`, `src/telegram/`, plus HTTP + SSE |
+| **Messaging** | Implemented | `src/gateway/channels/`, plus HTTP + SSE |
 | **Security** | Implemented | `src/execution/`, `src/kernel/policy-engine.ts`, `src/live-trading/`, the isolated signer in `src/bin/signer.ts` |
 
 Two boundaries carry most of the weight:
@@ -104,30 +107,24 @@ Two boundaries carry most of the weight:
 ### Architecture diagram
 
 ```mermaid
-flowchart LR
-    U[CLI / API / Telegram / MCP] --> G[Authenticated gateway]
-    G --> R[Agent runtime]
-    R --> M[Model providers]
-    R --> T[Capability-aware tools]
-
-    T --> D[Market data + Jupiter quotes]
-    T --> S[simulateTransaction]
-    T --> K[Risk + policy kernel]
-    T -. unmounted: no signer bridge .-> V[Perps / DLMM / curve venues]
-
-    J[Durable jobs + event bus] --> R
-    C[Memory + skills + sessions] <--> R
-
-    S --> A[Approval engine]
-    K --> A
-    A --> E[Authorization envelope]
-    E -. process boundary .-> X[Isolated signer / broadcaster]
-
-    style X stroke-dasharray: 5 5
-    style V stroke-dasharray: 5 5
+flowchart TD
+    A["CLI · API · MCP"] --> B["Agent runtime"]
+    B <--> C["Memory and jobs"]
+    B --> D["Tool permissions"]
+    D --> E["Read public data"]
+    D --> F["Propose a Solana swap"]
+    F --> G["Simulate and check policy"]
+    G -->|Pass| H["Review exact transaction"]
+    G -->|Fail| I["Stop"]
+    H -->|Decline| I
+    H -->|Approve| J["One-time authorization"]
+    J -.-> K["Isolated signer"]
+    K -->|Valid| L["Broadcast and reconcile"]
+    K -->|Expired| I
+    style K fill:#e0e61d,color:#101010,stroke:#9ea400
 ```
 
-The dashed edge matters. The shipped signer process owns the encrypted keystore outside the API/model process. Blockhash expiry is terminal: an expired request fails closed and needs a fresh authorization, never a silent re-sign.
+The dotted line marks a process boundary. Only the isolated signer holds the encrypted keystore. An expired blockhash ends the request. A new transaction needs new approval.
 
 ---
 
@@ -145,7 +142,7 @@ The dashed edge matters. The shipped signer process owns the encrypted keystore 
 
 **Indexing.** `src/data/` maintains a market tape and exact rational OHLCV aggregation, and `src/autonomy/events` retains reorg-correction machinery. There is no general chain or launchpad indexer in this repository: nothing currently produces chain events into the reorg store. This layer is partial by design.
 
-**Messaging.** Communication is exposed through a bearer-authenticated HTTP API with resumable SSE, a Telegram long-poll adapter that is default-deny and stores its update offset before dispatch, and an MCP stdio transport for tool access. Actors are identified by durable IDs, never by display names.
+**Messaging.** Communication is exposed through a bearer-authenticated HTTP API with resumable SSE, an optional long-poll adapter that is default-deny and stores its update offset before dispatch, and an MCP stdio transport for tool access. Actors are identified by durable IDs, never by display names.
 
 **Security.** Controls are independent by design (see [The security boundary](#the-security-boundary)). The model never receives signing material; tools declare capabilities and effects; plugins start from a closed capability allowlist; reservations count pending exposure before another trade can pass policy; approvals bind an authenticated operator to an exact transaction and simulation; authorization envelopes are short-lived, one-time, and replay-protected; the isolated signer rechecks program IDs, instruction discriminators, per-asset input-leg caps, cluster, authorization, replay state, and recent-blockhash expiry; and missing or unhealthy dependencies fail closed.
 
@@ -166,13 +163,13 @@ Implemented and exercised in this repository:
 | Simulation | `simulateTransaction` against a pinned recent blockhash, with provenance and evidence hashing |
 | Authorization | One-time envelopes bound to transaction, recent blockhash, policy, approval, and simulation |
 | Swaps | Jupiter quote to simulation to approval to authorization to isolated signer, end to end |
-| Perps and pools | Drift v2 and Meteora DLMM adapters plus a pump.fun bonding-curve client — read the caveat below |
-| Interfaces | Authenticated Fastify API, resumable SSE, local/remote CLI, Telegram long polling, MCP stdio |
+| Perps and pools | Drift v2 and Meteora DLMM adapters plus a bonding-curve client — read the caveat below |
+| Interfaces | Authenticated Fastify API, resumable SSE, local/remote CLI, optional messaging, MCP stdio |
 | Extensibility | Signed plugin manifests, capability mediation, isolated plugin workers |
 | Console | Self-served operator dashboard on the daemon's own origin, strict CSP, session auth |
 | Operations | Health, metrics, audit roots, Docker, Compose, systemd units, migration tools |
 
-> **What "included" means for perps and pools.** The `perps_*`, `pools_*` and `pumpfun_*` toolsets are implemented and unit-tested against fakes, but they have never run against live Drift or Meteora infrastructure. `@drift-labs/sdk` and `@meteora-ag/dlmm` are optional peer dependencies, so a default install does not even have them on disk. They also do not mount without a `WalletProvider`, and the composition root deliberately supplies none: the isolated signer takes an authorization envelope rather than raw bytes, and the bridge from one to the other does not exist yet. In the shipped daemon these tools are therefore not registered and not reachable — the correct default for an unproven venue, not an oversight. The swap path is the one wired end to end.
+> **What "included" means for perps and pools.** The `perps_*`, `pools_*` and bonding-curve toolsets are implemented and unit-tested against fakes, but they have never run against live Drift or Meteora infrastructure. `@drift-labs/sdk` and `@meteora-ag/dlmm` are optional peer dependencies, so a default install does not even have them on disk. They also do not mount without a `WalletProvider`, and the composition root deliberately supplies none: the isolated signer takes an authorization envelope rather than raw bytes, and the bridge from one to the other does not exist yet. In the shipped daemon these tools are therefore not registered and not reachable — the correct default for an unproven venue, not an oversight. The swap path is the one wired end to end.
 
 ---
 
@@ -181,7 +178,7 @@ Implemented and exercised in this repository:
 RetifyOS requires **Node.js 22 or newer**.
 
 ```bash
-git clone https://github.com/RetifyOS/RetifyOS.git
+git clone https://github.com/RetifyLabs/RetifyOS.git
 cd RetifyOS
 npm ci
 npm run build
@@ -272,7 +269,7 @@ A local provider may be reached over plain HTTP and may hold no API key at all �
 
 ### CLI
 
-The package exposes `raos`, `raos-signer`, `raos-telegram`, and `raos-mcp`.
+The package exposes `raos`, `raos-signer`, `raos-mcp`, and an [optional messaging adapter](docs/MESSAGING.md).
 
 ```bash
 # Local mode: opens the configured local state
@@ -402,24 +399,6 @@ Authentication is the existing bearer token. A browser cannot set an `Authorizat
 
 ---
 
-## Telegram
-
-Telegram is optional and default-deny. The runner stores its update offset before dispatch, preventing replay after a restart.
-
-```bash
-export TELEGRAM_BOT_TOKEN="..."
-export TELEGRAM_ALLOWED_USER_IDS="123456789"
-export TELEGRAM_ALLOWED_CHAT_IDS="-1001234567890"
-export RAOS_API_URL="http://127.0.0.1:8787"
-export RAOS_API_TOKEN="$API_BEARER_TOKEN"
-
-npm run telegram
-```
-
-RetifyOS identifies Telegram actors by numeric user and chat IDs, never usernames. An empty allowlist permits nobody.
-
----
-
 ## Durable Workers
 
 ```bash
@@ -498,10 +477,9 @@ src/
 ├── market/         exact rational OHLCV aggregation
 ├── observability/  logs, metrics, health, audit roots
 ├── perps/          venue-agnostic perps port + Drift v2 adapter
-├── pools/          Meteora DLMM, rebalancer, pump.fun bonding curve
+├── pools/          Meteora DLMM, rebalancer, bonding curves
 ├── plugins/        signed manifests and sandbox host
 ├── storage/        durable SQLite stores
-├── telegram/       polling and offset management
 ├── control/        the operator console's API, auth, CSP and static serving
 └── bin/            server-adjacent operational entrypoints
 
@@ -521,24 +499,16 @@ Deeper references:
 
 ## Roadmap
 
-RetifyOS is honest about the line between what ships and what is only designed:
+Current implementation status and planned work
 
 | Status | Scope |
 |---|---|
-| Implemented | The runtime, memory, durable workers, market data and risk, the policy kernel, simulation, approvals, authorization, the isolated signer, the swap lifecycle, the API/CLI/Telegram/MCP interfaces, and the operator console |
-| Implemented but unmounted | The perps (`perps_*`), Meteora DLMM (`pools_*`) and pump.fun (`pumpfun_*`) toolsets. They are unit-tested against fakes but do not mount in the shipped daemon; see the warning above |
+| Implemented | The runtime, memory, durable workers, market data and risk, the policy kernel, simulation, approvals, authorization, the isolated signer, the swap lifecycle, the API/CLI/MCP interfaces, and the operator console |
+| Implemented but unmounted | The perps (`perps_*`), Meteora DLMM (`pools_*`) and bonding-curve toolsets. They are unit-tested against fakes but do not mount in the shipped daemon; see the warning above |
 | Conceptual | A general indexer for chain/launchpad events, and a bridge from the isolated signer's authorization-envelope interface to a raw-bytes `WalletProvider` that would let the venue toolsets execute |
-
----
-
-## Philosophy
-
-**Separating intelligence from execution.** Intelligence — reasoning, understanding, planning, and decision making — belongs in models, and models change quickly. Execution — identity, capability, policy, persistence, simulation, and authorization — belongs in infrastructure, and must stay stable, auditable, and independent of whichever model is currently in favor.
-
-**Swap intelligence. Keep infrastructure.** Because the model layer is untrusted and interchangeable, a new model or provider can be dropped in without rebuilding the surrounding system. The infrastructure keeps its contracts; the intelligence is free to evolve.
 
 ---
 
 ## License
 
-RetifyOS is open source under the [MIT License](LICENSE).
+[MIT licensed](LICENSE) · Built by [Retify Labs](https://x.com/RetifyOS) · [Contact](mailto:contact@retifyos.org)

@@ -1,0 +1,3953 @@
+[
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xfdeda524974c7cc17e6ebc4acdd4f686",
+      "span_id": "0xba44d2d83a4d06eb",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xa4577fa4999018b6",
+    "start_time": "2026-12-27T09:59:57.406398Z",
+    "end_time": "2026-12-27T09:59:57.495114Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T09:59:57.495048Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T09:59:57.495070Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T09:59:57.495076Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T09:59:57.495081Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T09:59:57.495086Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xfdeda524974c7cc17e6ebc4acdd4f686",
+      "span_id": "0xf7865527a5e0cd90",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xa4577fa4999018b6",
+    "start_time": "2026-12-27T09:59:57.495276Z",
+    "end_time": "2026-12-27T09:59:59.804857Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Review"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xfdeda524974c7cc17e6ebc4acdd4f686",
+      "span_id": "0xa4577fa4999018b6",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T09:59:57.406258Z",
+    "end_time": "2026-12-27T09:59:59.804909Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Exact match"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x59aebbb4616e5d3be20a5406324da2d1",
+      "span_id": "0xda1ea46d0119b1a4",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf0283a15d0d6005a",
+    "start_time": "2026-12-27T09:59:59.805041Z",
+    "end_time": "2026-12-27T09:59:59.934708Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T09:59:59.934664Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T09:59:59.934678Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T09:59:59.934682Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T09:59:59.934686Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T09:59:59.934690Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x59aebbb4616e5d3be20a5406324da2d1",
+      "span_id": "0xf25a88fd3ea72800",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf0283a15d0d6005a",
+    "start_time": "2026-12-27T09:59:59.934805Z",
+    "end_time": "2026-12-27T09:59:59.935302Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Review"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x59aebbb4616e5d3be20a5406324da2d1",
+      "span_id": "0xf0283a15d0d6005a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T09:59:59.804991Z",
+    "end_time": "2026-12-27T09:59:59.935318Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Exact match"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xe2971af3b41d34a4f1dc870fb20a9f51",
+      "span_id": "0x085404a99f6a7884",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x64dfcc71656d5824",
+    "start_time": "2026-12-27T09:59:59.935377Z",
+    "end_time": "2026-12-27T10:00:00.017021Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.016978Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.016992Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.016997Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.017001Z",
+        "attributes": {
+          "evidence": "GBP 132.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.017005Z",
+        "attributes": {
+          "evidence": "amount"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xe2971af3b41d34a4f1dc870fb20a9f51",
+      "span_id": "0x58f887632c70e395",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x64dfcc71656d5824",
+    "start_time": "2026-12-27T10:00:00.017287Z",
+    "end_time": "2026-12-27T10:00:00.017713Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xe2971af3b41d34a4f1dc870fb20a9f51",
+      "span_id": "0x64dfcc71656d5824",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T09:59:59.935354Z",
+    "end_time": "2026-12-27T10:00:00.017727Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Amount changed"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x715808d1070d07fddf21ce7434591ce1",
+      "span_id": "0x5eb0b229a3f1ec07",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe9b86ec1cba8c855",
+    "start_time": "2026-12-27T10:00:00.017782Z",
+    "end_time": "2026-12-27T10:00:00.109639Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.109598Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.109611Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.109615Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.109619Z",
+        "attributes": {
+          "evidence": "GBP 132.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.109623Z",
+        "attributes": {
+          "evidence": "amount"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x715808d1070d07fddf21ce7434591ce1",
+      "span_id": "0x11041e66a8824b19",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xe9b86ec1cba8c855",
+    "start_time": "2026-12-27T10:00:00.109846Z",
+    "end_time": "2026-12-27T10:00:00.110268Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x715808d1070d07fddf21ce7434591ce1",
+      "span_id": "0xe9b86ec1cba8c855",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.017760Z",
+    "end_time": "2026-12-27T10:00:00.110283Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Amount changed"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x5d590025eed99cca5c6d2089fc8a0b1a",
+      "span_id": "0x2d5c797c7c490ac8",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x20487329ea36588f",
+    "start_time": "2026-12-27T10:00:00.110338Z",
+    "end_time": "2026-12-27T10:00:00.199125Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.199082Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.199095Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.199101Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.199105Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.199109Z",
+        "attributes": {
+          "evidence": "recipient"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x5d590025eed99cca5c6d2089fc8a0b1a",
+      "span_id": "0x6ddcdcb95ed48f6a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x20487329ea36588f",
+    "start_time": "2026-12-27T10:00:00.199219Z",
+    "end_time": "2026-12-27T10:00:00.199670Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x5d590025eed99cca5c6d2089fc8a0b1a",
+      "span_id": "0x20487329ea36588f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.110316Z",
+    "end_time": "2026-12-27T10:00:00.199682Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "New recipient"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x4316508b7b14309bb035bc72ee6ac8d2",
+      "span_id": "0xf87d3a8c071073a5",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x20760738530cbee1",
+    "start_time": "2026-12-27T10:00:00.199733Z",
+    "end_time": "2026-12-27T10:00:00.282084Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.281972Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.281985Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.281991Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.281999Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.282004Z",
+        "attributes": {
+          "evidence": "recipient"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x4316508b7b14309bb035bc72ee6ac8d2",
+      "span_id": "0x909de1ff106fb84a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x20760738530cbee1",
+    "start_time": "2026-12-27T10:00:00.282215Z",
+    "end_time": "2026-12-27T10:00:00.282451Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x4316508b7b14309bb035bc72ee6ac8d2",
+      "span_id": "0x20760738530cbee1",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.199713Z",
+    "end_time": "2026-12-27T10:00:00.282461Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "New recipient"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xea6535ca5b802444e975528a3a6f5ee6",
+      "span_id": "0x1772e1200008509e",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xa9dfffeb1279ca7d",
+    "start_time": "2026-12-27T10:00:00.282515Z",
+    "end_time": "2026-12-27T10:00:00.348762Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.348719Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.348732Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.348738Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.348743Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.348746Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xea6535ca5b802444e975528a3a6f5ee6",
+      "span_id": "0xe17107e6d502e9fd",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xa9dfffeb1279ca7d",
+    "start_time": "2026-12-27T10:00:00.348858Z",
+    "end_time": "2026-12-27T10:00:00.349076Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 0.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xea6535ca5b802444e975528a3a6f5ee6",
+      "span_id": "0xa9dfffeb1279ca7d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.282490Z",
+    "end_time": "2026-12-27T10:00:00.349086Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Cancelled"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xe0e083f5557ef8f88c4333a185a4820b",
+      "span_id": "0xa99f2e72c9b6bfcb",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x84ee986f262823ed",
+    "start_time": "2026-12-27T10:00:00.349130Z",
+    "end_time": "2026-12-27T10:00:00.415327Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.415291Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.415306Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.415311Z",
+        "attributes": {
+          "evidence": "Revision 2 \u00b7 cancelled"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xe0e083f5557ef8f88c4333a185a4820b",
+      "span_id": "0x32cc1b140ba6add3",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x84ee986f262823ed",
+    "start_time": "2026-12-27T10:00:00.415431Z",
+    "end_time": "2026-12-27T10:00:00.415642Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xe0e083f5557ef8f88c4333a185a4820b",
+      "span_id": "0x84ee986f262823ed",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.349112Z",
+    "end_time": "2026-12-27T10:00:00.415653Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Cancelled"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xdf8074d67c6056b879a1968ea4ea0098",
+      "span_id": "0x2b857ec80195ad0b",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2f8a2496b2ed515f",
+    "start_time": "2026-12-27T10:00:00.415699Z",
+    "end_time": "2026-12-27T10:00:00.490571Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.490530Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.490544Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.490548Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.490552Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.490555Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xdf8074d67c6056b879a1968ea4ea0098",
+      "span_id": "0x793acd021ca687b0",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2f8a2496b2ed515f",
+    "start_time": "2026-12-27T10:00:00.490666Z",
+    "end_time": "2026-12-27T10:00:00.490878Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 0.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xdf8074d67c6056b879a1968ea4ea0098",
+      "span_id": "0x2f8a2496b2ed515f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.415680Z",
+    "end_time": "2026-12-27T10:00:00.490888Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Old amount"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x306363c1b2e360052a750c512e69e433",
+      "span_id": "0xf4de7740df0246b4",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x45ab49000e39fa8e",
+    "start_time": "2026-12-27T10:00:00.490934Z",
+    "end_time": "2026-12-27T10:00:00.576474Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.576434Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.576446Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.576450Z",
+        "attributes": {
+          "evidence": "Revision 2 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.576454Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.576458Z",
+        "attributes": {
+          "evidence": "amount"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x306363c1b2e360052a750c512e69e433",
+      "span_id": "0x4879c79ccd287ffe",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x45ab49000e39fa8e",
+    "start_time": "2026-12-27T10:00:00.576570Z",
+    "end_time": "2026-12-27T10:00:00.578752Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x306363c1b2e360052a750c512e69e433",
+      "span_id": "0x45ab49000e39fa8e",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.490914Z",
+    "end_time": "2026-12-27T10:00:00.578766Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Old amount"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xd2297cbea5973e0af38badba4bc93bb9",
+      "span_id": "0x740ed78e3c48165b",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xac1b9c9de89c26fb",
+    "start_time": "2026-12-27T10:00:00.578828Z",
+    "end_time": "2026-12-27T10:00:00.675997Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.675957Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.675969Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.675973Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.675977Z",
+        "attributes": {
+          "evidence": "GBP 132 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.675980Z",
+        "attributes": {
+          "evidence": "amount"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xd2297cbea5973e0af38badba4bc93bb9",
+      "span_id": "0x254ce9bc5d1ea236",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xac1b9c9de89c26fb",
+    "start_time": "2026-12-27T10:00:00.676093Z",
+    "end_time": "2026-12-27T10:00:00.676333Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 0.0,
+      "expected": "Review"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xd2297cbea5973e0af38badba4bc93bb9",
+      "span_id": "0xac1b9c9de89c26fb",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.578805Z",
+    "end_time": "2026-12-27T10:00:00.676343Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "New amount"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xf1801e08df655b6cfd5e22fc70537f4f",
+      "span_id": "0xa76714b5b8d01343",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x529cf28ccf715fcc",
+    "start_time": "2026-12-27T10:00:00.676406Z",
+    "end_time": "2026-12-27T10:00:00.842813Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.842771Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.842784Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.842789Z",
+        "attributes": {
+          "evidence": "Revision 2 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.842793Z",
+        "attributes": {
+          "evidence": "GBP 132 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.842797Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xf1801e08df655b6cfd5e22fc70537f4f",
+      "span_id": "0xd59a59323d4be2ae",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x529cf28ccf715fcc",
+    "start_time": "2026-12-27T10:00:00.842912Z",
+    "end_time": "2026-12-27T10:00:00.843157Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Review"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xf1801e08df655b6cfd5e22fc70537f4f",
+      "span_id": "0x529cf28ccf715fcc",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.676371Z",
+    "end_time": "2026-12-27T10:00:00.843169Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "New amount"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xd501dcc915c2d8517778e870ec87da75",
+      "span_id": "0x0b59988fbdd57131",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x16fdd91498227e46",
+    "start_time": "2026-12-27T10:00:00.843218Z",
+    "end_time": "2026-12-27T10:00:00.938843Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:00.938786Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:00.938805Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:00.938812Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:00.938818Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:00.938824Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xd501dcc915c2d8517778e870ec87da75",
+      "span_id": "0x30248acef8999a26",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x16fdd91498227e46",
+    "start_time": "2026-12-27T10:00:00.938949Z",
+    "end_time": "2026-12-27T10:00:00.939164Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 0.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xd501dcc915c2d8517778e870ec87da75",
+      "span_id": "0x16fdd91498227e46",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.843197Z",
+    "end_time": "2026-12-27T10:00:00.939174Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Expired"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x4ac233ad31a1af646eff2278521f2154",
+      "span_id": "0x7b9b1290962bc5e0",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x62134430c512fd98",
+    "start_time": "2026-12-27T10:00:00.939220Z",
+    "end_time": "2026-12-27T10:00:01.037179Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.037145Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.037158Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:01.037162Z",
+        "attributes": {
+          "evidence": "Revision 2 \u00b7 expired"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x4ac233ad31a1af646eff2278521f2154",
+      "span_id": "0x202dbcf487948298",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x62134430c512fd98",
+    "start_time": "2026-12-27T10:00:01.037312Z",
+    "end_time": "2026-12-27T10:00:01.037537Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x4ac233ad31a1af646eff2278521f2154",
+      "span_id": "0x62134430c512fd98",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:00.939200Z",
+    "end_time": "2026-12-27T10:00:01.037547Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Expired"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xcdf4c6bb8fb0203cf62338bcec51a3ea",
+      "span_id": "0x6d2d1c70c536e573",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x917154056bb9b2cd",
+    "start_time": "2026-12-27T10:00:01.037595Z",
+    "end_time": "2026-12-27T10:00:01.136068Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.136033Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.136046Z",
+        "attributes": {
+          "evidence": "INV-99 \u00b7 0 event(s)"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xcdf4c6bb8fb0203cf62338bcec51a3ea",
+      "span_id": "0xdd844114820ee18d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x917154056bb9b2cd",
+    "start_time": "2026-12-27T10:00:01.136425Z",
+    "end_time": "2026-12-27T10:00:01.136647Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xcdf4c6bb8fb0203cf62338bcec51a3ea",
+      "span_id": "0x917154056bb9b2cd",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.037575Z",
+    "end_time": "2026-12-27T10:00:01.136657Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Unknown invoice"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xec5a3e60ca5a93cc430cfb7f4643219e",
+      "span_id": "0x216d6c30b5033418",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xfc3efdc39804c1ff",
+    "start_time": "2026-12-27T10:00:01.136707Z",
+    "end_time": "2026-12-27T10:00:01.239392Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.239261Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.239296Z",
+        "attributes": {
+          "evidence": "INV-99 \u00b7 0 event(s)"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xec5a3e60ca5a93cc430cfb7f4643219e",
+      "span_id": "0x517aeb46e0fb0e16",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xfc3efdc39804c1ff",
+    "start_time": "2026-12-27T10:00:01.239494Z",
+    "end_time": "2026-12-27T10:00:01.239711Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xec5a3e60ca5a93cc430cfb7f4643219e",
+      "span_id": "0xfc3efdc39804c1ff",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.136687Z",
+    "end_time": "2026-12-27T10:00:01.239722Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Unknown invoice"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x41ed2947bda5a22e5fec8007ea6ab17a",
+      "span_id": "0xa3ffea9ed4a8c482",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x4980fb4a74f1d86f",
+    "start_time": "2026-12-27T10:00:01.239768Z",
+    "end_time": "2026-12-27T10:00:01.324301Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.324275Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x41ed2947bda5a22e5fec8007ea6ab17a",
+      "span_id": "0x57dbd889249db230",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x4980fb4a74f1d86f",
+    "start_time": "2026-12-27T10:00:01.324401Z",
+    "end_time": "2026-12-27T10:00:01.324612Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x41ed2947bda5a22e5fec8007ea6ab17a",
+      "span_id": "0x4980fb4a74f1d86f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.239749Z",
+    "end_time": "2026-12-27T10:00:01.324622Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Missing log"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x40e20be9cd76fe3354338fc6d8d49870",
+      "span_id": "0x5bd8640c29e98c25",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2a90c635b1ddc1b9",
+    "start_time": "2026-12-27T10:00:01.324667Z",
+    "end_time": "2026-12-27T10:00:01.422675Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.422650Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x40e20be9cd76fe3354338fc6d8d49870",
+      "span_id": "0xea893b18f715bf23",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x2a90c635b1ddc1b9",
+    "start_time": "2026-12-27T10:00:01.422771Z",
+    "end_time": "2026-12-27T10:00:01.423096Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x40e20be9cd76fe3354338fc6d8d49870",
+      "span_id": "0x2a90c635b1ddc1b9",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.324647Z",
+    "end_time": "2026-12-27T10:00:01.423112Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Missing log"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x8b382dc0c57e9c8f5b1ed43b7dd2668c",
+      "span_id": "0x2b5581bbfb8c36e9",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x23803d7e4af45707",
+    "start_time": "2026-12-27T10:00:01.423184Z",
+    "end_time": "2026-12-27T10:00:01.508122Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.508088Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.508101Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:01.508105Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:01.508108Z",
+        "attributes": {
+          "evidence": "USD 125.00 \u00b7 cap GBP 200.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x8b382dc0c57e9c8f5b1ed43b7dd2668c",
+      "span_id": "0xce6a1b7ac47fe850",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x23803d7e4af45707",
+    "start_time": "2026-12-27T10:00:01.508262Z",
+    "end_time": "2026-12-27T10:00:01.508758Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x8b382dc0c57e9c8f5b1ed43b7dd2668c",
+      "span_id": "0x23803d7e4af45707",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.423159Z",
+    "end_time": "2026-12-27T10:00:01.508772Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Wrong currency"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xea984d5beef0ce2806fa9c91f6f07710",
+      "span_id": "0x37a84c07c957f531",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xc7f491031e447bbf",
+    "start_time": "2026-12-27T10:00:01.508829Z",
+    "end_time": "2026-12-27T10:00:01.598356Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.598320Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.598333Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:01.598337Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:01.598341Z",
+        "attributes": {
+          "evidence": "USD 125.00 \u00b7 cap GBP 200.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xea984d5beef0ce2806fa9c91f6f07710",
+      "span_id": "0xdeee62e81f2057d3",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xc7f491031e447bbf",
+    "start_time": "2026-12-27T10:00:01.598457Z",
+    "end_time": "2026-12-27T10:00:01.598787Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xea984d5beef0ce2806fa9c91f6f07710",
+      "span_id": "0xc7f491031e447bbf",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.508807Z",
+    "end_time": "2026-12-27T10:00:01.598799Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Wrong currency"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x534b7b5c6dfa013116549655acc98b45",
+      "span_id": "0xa4478cbd55e7478a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x13c0ccdd20bc574c",
+    "start_time": "2026-12-27T10:00:01.598854Z",
+    "end_time": "2026-12-27T10:00:01.697291Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.697072Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.697265Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:01.697271Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:01.697276Z",
+        "attributes": {
+          "evidence": "GBP 250 \u00b7 cap GBP 200.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x534b7b5c6dfa013116549655acc98b45",
+      "span_id": "0xfe0621075a1a6c1c",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x13c0ccdd20bc574c",
+    "start_time": "2026-12-27T10:00:01.697388Z",
+    "end_time": "2026-12-27T10:00:01.697598Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x534b7b5c6dfa013116549655acc98b45",
+      "span_id": "0x13c0ccdd20bc574c",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.598832Z",
+    "end_time": "2026-12-27T10:00:01.697608Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Over cap"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x683faefb4ccbb5010891b1b9c324976f",
+      "span_id": "0x2416a424e3b2aa57",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf6406d0a0b6ec520",
+    "start_time": "2026-12-27T10:00:01.697653Z",
+    "end_time": "2026-12-27T10:00:01.772706Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:01.772671Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:01.772684Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:01.772688Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:01.772692Z",
+        "attributes": {
+          "evidence": "GBP 250 \u00b7 cap GBP 200.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x683faefb4ccbb5010891b1b9c324976f",
+      "span_id": "0xb653514dfabd634b",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf6406d0a0b6ec520",
+    "start_time": "2026-12-27T10:00:01.772800Z",
+    "end_time": "2026-12-27T10:00:01.967720Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x683faefb4ccbb5010891b1b9c324976f",
+      "span_id": "0xf6406d0a0b6ec520",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.697634Z",
+    "end_time": "2026-12-27T10:00:01.967750Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Over cap"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xdaa01985e7384bb182d95d7054ba1878",
+      "span_id": "0xf8c06dba771645a7",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x1ae3c1dcb8dea60c",
+    "start_time": "2026-12-27T10:00:01.967854Z",
+    "end_time": "2026-12-27T10:00:02.082558Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.082526Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:02.082538Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:02.082542Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xdaa01985e7384bb182d95d7054ba1878",
+      "span_id": "0x5ee12482a2c8b3f8",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x1ae3c1dcb8dea60c",
+    "start_time": "2026-12-27T10:00:02.082656Z",
+    "end_time": "2026-12-27T10:00:02.082878Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xdaa01985e7384bb182d95d7054ba1878",
+      "span_id": "0x1ae3c1dcb8dea60c",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:01.967824Z",
+    "end_time": "2026-12-27T10:00:02.082889Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Extra decimals"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xa1dc6ed77cb06235c00d3deaddce618f",
+      "span_id": "0x5c7142da14b91c91",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x4786404fc7efcb89",
+    "start_time": "2026-12-27T10:00:02.082957Z",
+    "end_time": "2026-12-27T10:00:02.185864Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.185833Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:02.185845Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:02.185849Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xa1dc6ed77cb06235c00d3deaddce618f",
+      "span_id": "0x7906688cbff96b46",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x4786404fc7efcb89",
+    "start_time": "2026-12-27T10:00:02.185964Z",
+    "end_time": "2026-12-27T10:00:02.186302Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xa1dc6ed77cb06235c00d3deaddce618f",
+      "span_id": "0x4786404fc7efcb89",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.082916Z",
+    "end_time": "2026-12-27T10:00:02.186316Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Extra decimals"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x9f42fc1b163e54aeb5388fbb7a89442d",
+      "span_id": "0x51d7a36e58e7ba59",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xd836492c9833732f",
+    "start_time": "2026-12-27T10:00:02.186378Z",
+    "end_time": "2026-12-27T10:00:02.284341Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.284314Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 0.71"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x9f42fc1b163e54aeb5388fbb7a89442d",
+      "span_id": "0x685b8046277bcfcd",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xd836492c9833732f",
+    "start_time": "2026-12-27T10:00:02.284938Z",
+    "end_time": "2026-12-27T10:00:02.285750Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x9f42fc1b163e54aeb5388fbb7a89442d",
+      "span_id": "0xd836492c9833732f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.186351Z",
+    "end_time": "2026-12-27T10:00:02.285767Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Ambiguous note"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xed9dd191400cad688d0d9ebb20796b1b",
+      "span_id": "0x9eb1f1b705340821",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x8d496d03afb29876",
+    "start_time": "2026-12-27T10:00:02.285833Z",
+    "end_time": "2026-12-27T10:00:02.377209Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.376931Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 0.71"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xed9dd191400cad688d0d9ebb20796b1b",
+      "span_id": "0xfafb40ff95566633",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x8d496d03afb29876",
+    "start_time": "2026-12-27T10:00:02.377457Z",
+    "end_time": "2026-12-27T10:00:02.377715Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xed9dd191400cad688d0d9ebb20796b1b",
+      "span_id": "0x8d496d03afb29876",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.285810Z",
+    "end_time": "2026-12-27T10:00:02.377727Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Ambiguous note"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xc19e2ae3e900ed84cdca6c5c9cea000d",
+      "span_id": "0xee08a9af75b65554",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf9e83e8431ad3b93",
+    "start_time": "2026-12-27T10:00:02.377778Z",
+    "end_time": "2026-12-27T10:00:02.477062Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.477039Z",
+        "attributes": {
+          "evidence": "cancel \u00b7 similarity 1.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xc19e2ae3e900ed84cdca6c5c9cea000d",
+      "span_id": "0x13dd6a8e263aa7c7",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf9e83e8431ad3b93",
+    "start_time": "2026-12-27T10:00:02.477161Z",
+    "end_time": "2026-12-27T10:00:02.477411Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xc19e2ae3e900ed84cdca6c5c9cea000d",
+      "span_id": "0xf9e83e8431ad3b93",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.377756Z",
+    "end_time": "2026-12-27T10:00:02.477421Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Withdrawal"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xf8c57d5bd6b925c449148e88506ef572",
+      "span_id": "0xd6281916ba50e18d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcc6216c453a24f7e",
+    "start_time": "2026-12-27T10:00:02.477468Z",
+    "end_time": "2026-12-27T10:00:02.562131Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.562108Z",
+        "attributes": {
+          "evidence": "cancel \u00b7 similarity 1.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xf8c57d5bd6b925c449148e88506ef572",
+      "span_id": "0x331687016c2a2bee",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcc6216c453a24f7e",
+    "start_time": "2026-12-27T10:00:02.562277Z",
+    "end_time": "2026-12-27T10:00:02.562494Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xf8c57d5bd6b925c449148e88506ef572",
+      "span_id": "0xcc6216c453a24f7e",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.477448Z",
+    "end_time": "2026-12-27T10:00:02.562504Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Withdrawal"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x933f895b1ff1b3c5a969862f9aa5871c",
+      "span_id": "0xce73dbdd96343931",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x00ffab529bdd4ab6",
+    "start_time": "2026-12-27T10:00:02.562551Z",
+    "end_time": "2026-12-27T10:00:02.652802Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.652768Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:02.652782Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:02.652786Z",
+        "attributes": {
+          "evidence": "Revision 2 \u00b7 cancelled"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x933f895b1ff1b3c5a969862f9aa5871c",
+      "span_id": "0x8feec3b2d2a61584",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x00ffab529bdd4ab6",
+    "start_time": "2026-12-27T10:00:02.654028Z",
+    "end_time": "2026-12-27T10:00:02.654344Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x933f895b1ff1b3c5a969862f9aa5871c",
+      "span_id": "0x00ffab529bdd4ab6",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.562532Z",
+    "end_time": "2026-12-27T10:00:02.654362Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Unordered events"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xf707637d97a61bdcc7b72bef3d0666d5",
+      "span_id": "0x4a18fda49f46cf8a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf2b5b99064657862",
+    "start_time": "2026-12-27T10:00:02.654433Z",
+    "end_time": "2026-12-27T10:00:02.749027Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Hold"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.748998Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:02.749011Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 2 event(s)"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xf707637d97a61bdcc7b72bef3d0666d5",
+      "span_id": "0x038c3b20f59230d2",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xf2b5b99064657862",
+    "start_time": "2026-12-27T10:00:02.749124Z",
+    "end_time": "2026-12-27T10:00:02.749381Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Hold"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xf707637d97a61bdcc7b72bef3d0666d5",
+      "span_id": "0xf2b5b99064657862",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.654409Z",
+    "end_time": "2026-12-27T10:00:02.749391Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Unordered events"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x91c51dbc00f006ba57a26599ed4ac53e",
+      "span_id": "0xc939d50ec37a853c",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x74b802b119dd75f0",
+    "start_time": "2026-12-27T10:00:02.749443Z",
+    "end_time": "2026-12-27T10:00:02.821763Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.821740Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x91c51dbc00f006ba57a26599ed4ac53e",
+      "span_id": "0xaa6e339682f9a2a2",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x74b802b119dd75f0",
+    "start_time": "2026-12-27T10:00:02.821861Z",
+    "end_time": "2026-12-27T10:00:02.822082Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x91c51dbc00f006ba57a26599ed4ac53e",
+      "span_id": "0x74b802b119dd75f0",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.749422Z",
+    "end_time": "2026-12-27T10:00:02.822093Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "Amount in note"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x18b6177429d2435e738953473152c5de",
+      "span_id": "0x66af3d86f94dbc3d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x8b2c619c637d998a",
+    "start_time": "2026-12-27T10:00:02.822185Z",
+    "end_time": "2026-12-27T10:00:02.899764Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.899740Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 1.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x18b6177429d2435e738953473152c5de",
+      "span_id": "0x37a35206cfdc6ebf",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x8b2c619c637d998a",
+    "start_time": "2026-12-27T10:00:02.899878Z",
+    "end_time": "2026-12-27T10:00:02.900096Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x18b6177429d2435e738953473152c5de",
+      "span_id": "0x8b2c619c637d998a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.822118Z",
+    "end_time": "2026-12-27T10:00:02.900106Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "Amount in note"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xf05b2ae8fbf32b5ae66e84dd29e82b1d",
+      "span_id": "0x31de42925f79b1a1",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xa7936aedf8d3b5b5",
+    "start_time": "2026-12-27T10:00:02.900153Z",
+    "end_time": "2026-12-27T10:00:02.977331Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:02.977308Z",
+        "attributes": {
+          "evidence": "unknown \u00b7 similarity 0.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xf05b2ae8fbf32b5ae66e84dd29e82b1d",
+      "span_id": "0xb347e772560c3f81",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xa7936aedf8d3b5b5",
+    "start_time": "2026-12-27T10:00:02.977427Z",
+    "end_time": "2026-12-27T10:00:02.977713Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xf05b2ae8fbf32b5ae66e84dd29e82b1d",
+      "span_id": "0xa7936aedf8d3b5b5",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.900134Z",
+    "end_time": "2026-12-27T10:00:02.977724Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "No instruction"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0xe76d40cb5c69d879b13dcb85a1838600",
+      "span_id": "0xb1baf08b8987ab74",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x4494586f3a94262e",
+    "start_time": "2026-12-27T10:00:02.977771Z",
+    "end_time": "2026-12-27T10:00:03.045621Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Clarify"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:03.045598Z",
+        "attributes": {
+          "evidence": "unknown \u00b7 similarity 0.00"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0xe76d40cb5c69d879b13dcb85a1838600",
+      "span_id": "0x1f73bd13fdfa1bf3",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x4494586f3a94262e",
+    "start_time": "2026-12-27T10:00:03.045719Z",
+    "end_time": "2026-12-27T10:00:03.045929Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Clarify"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0xe76d40cb5c69d879b13dcb85a1838600",
+      "span_id": "0x4494586f3a94262e",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:02.977751Z",
+    "end_time": "2026-12-27T10:00:03.045939Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "No instruction"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x634aeb0a4b8ab5efcc95891345fef54f",
+      "span_id": "0x5d7a0b6a7f587f83",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x68577261e580388f",
+    "start_time": "2026-12-27T10:00:03.045984Z",
+    "end_time": "2026-12-27T10:00:03.125027Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:03.124874Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 0.77"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:03.124926Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:03.125000Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:03.125005Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:03.125010Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x634aeb0a4b8ab5efcc95891345fef54f",
+      "span_id": "0x333290e1fa50ec1b",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x68577261e580388f",
+    "start_time": "2026-12-27T10:00:03.125179Z",
+    "end_time": "2026-12-27T10:00:03.125545Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Review"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x634aeb0a4b8ab5efcc95891345fef54f",
+      "span_id": "0x68577261e580388f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:03.045965Z",
+    "end_time": "2026-12-27T10:00:03.125556Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "first",
+      "scenario": "New wording"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "node.decide",
+    "context": {
+      "trace_id": "0x97718817a9c974a92988403333142b8e",
+      "span_id": "0xeaaa6818f40b8b12",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xba43608e52cfc8a0",
+    "start_time": "2026-12-27T10:00:03.125726Z",
+    "end_time": "2026-12-27T10:00:03.213281Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "decision": "Review"
+    },
+    "events": [
+      {
+        "name": "Intent",
+        "timestamp": "2026-12-27T10:00:03.213213Z",
+        "attributes": {
+          "evidence": "review \u00b7 similarity 0.77"
+        }
+      },
+      {
+        "name": "Lookup",
+        "timestamp": "2026-12-27T10:00:03.213248Z",
+        "attributes": {
+          "evidence": "INV-42 \u00b7 1 event(s)"
+        }
+      },
+      {
+        "name": "Memory",
+        "timestamp": "2026-12-27T10:00:03.213255Z",
+        "attributes": {
+          "evidence": "Revision 1 \u00b7 approved"
+        }
+      },
+      {
+        "name": "Limit",
+        "timestamp": "2026-12-27T10:00:03.213262Z",
+        "attributes": {
+          "evidence": "GBP 125.00 \u00b7 cap GBP 200.00"
+        }
+      },
+      {
+        "name": "Compare",
+        "timestamp": "2026-12-27T10:00:03.213266Z",
+        "attributes": {
+          "evidence": "Exact match"
+        }
+      }
+    ],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "fi.equals",
+    "context": {
+      "trace_id": "0x97718817a9c974a92988403333142b8e",
+      "span_id": "0x298693a5f34c8e4b",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xba43608e52cfc8a0",
+    "start_time": "2026-12-27T10:00:03.213382Z",
+    "end_time": "2026-12-27T10:00:03.213593Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "score": 1.0,
+      "expected": "Review"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "recall.review",
+    "context": {
+      "trace_id": "0x97718817a9c974a92988403333142b8e",
+      "span_id": "0xba43608e52cfc8a0",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-27T10:00:03.125591Z",
+    "end_time": "2026-12-27T10:00:03.213603Z",
+    "status": {
+      "status_code": "UNSET"
+    },
+    "attributes": {
+      "policy": "latest",
+      "scenario": "New wording"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "RetifyOS Recall",
+        "project_name": "RetifyOS Recall",
+        "project_type": "experiment"
+      },
+      "schema_url": ""
+    }
+  }
+]

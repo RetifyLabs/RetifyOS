@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recall · RetifyOS</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c100f;color:#f5f6f0;font:16px/1.45 system-ui,sans-serif;--lime:#e3e734;--line:#303733;--dim:#b3bcb6}
+main{max-width:1120px;margin:auto;padding:0 26px 28px}
+header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:16px 0;border-bottom:1px solid var(--line);font-size:20px;font-weight:650;letter-spacing:-.5px}
+header img{border-radius:10px;width:44px}header span{color:var(--lime)}
+nav{margin-left:auto;gap:5px}
+button,input,select{font:inherit;border:1px solid #424a45;color:inherit;background:#111513;border-radius:9px;padding:10px 14px;min-width:0;max-width:100%}
+button,select{cursor:pointer}button:hover{border-color:var(--lime)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--lime)}
+button{font-size:14px;font-weight:600}nav button{border:0;color:var(--dim);background:transparent}nav .chosen{color:#edf194;background:#2d301d}
+h1{font-size:clamp(28px,4vw,42px);letter-spacing:-1.6px;line-height:1.1;margin:10px 0}
+h2{font-size:22px;letter-spacing:-.5px;margin:0}p{margin:6px 0;color:var(--dim)}
+small,.k{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:1.35px;text-transform:uppercase;color:var(--dim)}
+.k{color:var(--lime)}.hero{margin:26px 0 20px}.layout{display:grid;grid-template-columns:1fr 1.07fr;gap:17px}
+article{background:#161b19;padding:22px 24px;border-radius:17px;border:1px solid var(--line);min-width:0}
+label{display:grid;gap:5px;color:#c7d0cb;font-size:14px;margin:14px 0;min-width:0}input,select{color:#f5f6f0;font-size:16px;width:100%}
+.pair{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}.pair label{margin:0}.primary{background:var(--lime);border-color:var(--lime);color:#151606}
+.line{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+#decision{color:#a0e9c2;font-size:32px;margin:4px 0;letter-spacing:-1px}#decision[data-state=Hold]{color:#ffb87f}#decision[data-state=Clarify]{color:#9cc8ff}
+#why{min-height:52px;color:#e6e8e6}.step{padding:9px 0;display:grid;grid-template-columns:110px 1fr;gap:10px;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}.step b{font-weight:500;color:var(--dim)}.step:last-child{border:0}
+.num{font:12px monospace;color:var(--lime);margin-right:10px}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--dim);font-size:13px;padding:18px 0}
+#result{font-size:14px;color:#ecf09b}#metrics{font-size:24px;font-weight:600}#metrics span{color:var(--lime)}
+#caseList{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:14px}#caseList button{text-align:left;font-size:13px;padding:7px 9px}#caseList .selected{color:var(--lime);border-color:var(--lime)}#caseList .miss:before{content:"• ";color:#ffb87f}
+code{font-size:12px;overflow-wrap:anywhere;color:var(--dim)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}nav{margin-left:0}main{padding:0 14px}article{padding:17px}.step{grid-template-columns:90px 1fr}.row{gap:7px}.pair{grid-template-columns:1fr}.pair label+label{margin-top:4px}header{font-size:18px}button{min-height:44px}}
+</style>
+<main>
+<header><img src="logo.jpg" alt=""><div>RetifyOS <span>Recall</span></div><nav><button id="desk" class="chosen">Review desk</button><button id="results">Future AGI evidence</button></nav></header>
+<section id="review">
+<div class="hero"><div class="k">Invoice INV-42 &nbsp; / &nbsp; GBP 200.00 limit</div>
+<h1>Does the approval still stand?</h1><p>Compare a queued request with the last decision recorded for Atlas Print.</p></div>
+<div class="layout">
+<article>
+<h2>Payment proposal</h2>
+<label>Recorded approval history<select id="history">
+<option value="original">01 · Approved £125.00</option>
+<option value="cancel">02 · Cancelled after approval</option>
+<option value="amend">02 · Revised approval to £132.00</option>
+<option value="expire">02 · Expired after approval</option>
+<option value="missing">No records available</option></select></label>
+<div class="pair"><label>Recipient<input id="vendor" value="Atlas Print" maxlength="60"></label><label>Amount in GBP<input id="amount" inputmode="decimal" value="125.00" maxlength="16"></label></div>
+<label>Operator instruction<input id="note" value="Review this invoice" maxlength="160"></label>
+<div class="row"><button class="primary" id="run">Replay request</button><button id="cancel">Cancel approval</button><button id="reset">Reset</button></div>
+<div class="line" id="result" role="status"></div>
+</article>
+<article aria-live="polite"><small>Agent decision</small><h2 id="decision"></h2><p id="why"></p>
+<div class="line"><small>Decision trace</small><div id="trace"></div></div></article>
+</div>
+</section>
+<section id="report" hidden>
+<div class="hero"><div class="k">Future AGI · traceAI + ai-evaluation · local run</div>
+<h1>What changed after replay?</h1><p>Exact decision matches on synthetic cases. Orange dots mark baseline errors.</p></div>
+<div class="layout"><article><div id="metrics"></div><div id="caseList"></div></article>
+<article><small id="expected"></small><h2 id="caseName"></h2><p id="comparison"></p><div class="line"><small>Latest record · trace events</small><div id="events"></div></div>
+<div class="line"><small>Trace ID</small><br><code id="tid"></code><p id="evalSummary"></p></div></article></div>
+</section>
+<footer><span>Retify Labs &nbsp; / &nbsp; Future AGI Hacks · Open Innovation</span><span>Fictional records · No wallet · No transfers</span></footer>
+</main>
+<script src="agent.js"></script><script src="evidence/report.js"></script>
+<script>
+const el=id=>document.getElementById(id), key='retify-recall-sample-v1'
+const baseRecord={id:'INV-42',vendor:'Atlas Print',kind:'approved',rev:1,cents:12500}
+const logFor={original:[baseRecord],cancel:[baseRecord,{id:'INV-42',rev:2,kind:'cancelled'}],amend:[baseRecord,{...baseRecord,rev:2,cents:13200}],expire:[baseRecord,{id:'INV-42',rev:2,kind:'expired'}],missing:[]}
+function draw(id,events){
+ const list=el(id);list.replaceChildren()
+ events.forEach(([name,value],i)=>{
+  const row=document.createElement('div'),title=document.createElement('b'),idx=document.createElement('span'),body=document.createElement('span')
+  row.className='step';idx.className='num';idx.textContent='0'+(i+1);title.append(idx,name);body.textContent=value;row.append(title,body);list.append(row)
+ })
+}
+function run(status='Replayed from the recorded history'){
+ const state=el('history').value
+ try{localStorage.setItem(key,state)}catch{status='Storage unavailable · session only'}
+ const out=recall(JSON.parse(JSON.stringify(logFor[state])),{id:'INV-42',vendor:el('vendor').value,amount:el('amount').value,unit:'GBP',note:el('note').value})
+ el('decision').textContent=out.state;el('decision').dataset.state=out.state;el('why').textContent=out.reason;draw('trace',out.trace)
+ el('result').textContent=status
+}
+el('run').onclick=()=>run()
+el('history').onchange=()=>run('Updated the sample history')
+el('cancel').onclick=()=>{el('history').value='cancel';run('Cancellation recorded · revision 2')}
+el('reset').onclick=()=>{el('history').value='original';el('amount').value='125.00';el('vendor').value='Atlas Print';el('note').value='Review this invoice';run('Original example restored')}
+for(const id of ['note','vendor','amount'])el(id).oninput=()=>run('Rechecked the edited proposal')
+let saved
+try{saved=localStorage.getItem(key)}catch{}
+if(Object.hasOwn(logFor,saved))el('history').value=saved
+run(saved?'Recovered sample history from this browser':'Original example · review only')
+function tab(evidence){
+ el('report').hidden=!evidence;el('review').hidden=evidence
+ el('desk').classList.toggle('chosen',!evidence);el('results').classList.toggle('chosen',evidence)
+}
+el('desk').onclick=()=>tab(false);el('results').onclick=()=>tab(true)
+const rows=window.report.cases
+function score(ver){return rows.reduce((n,r)=>n+r[ver].score,0)+'/'+rows.length}
+const latest=document.createElement('span');latest.textContent=score('latest')
+el('metrics').append(score('first')+' → ',latest)
+function inspect(i){
+ const r=rows[i]
+ Array.from(el('caseList').children).forEach((btn,j)=>btn.classList.toggle('selected',i===j))
+ el('caseName').textContent=r.label;el('expected').textContent='Expected · '+r.expected
+ el('comparison').textContent='First record → '+r.first.actual+'   /   Latest → '+r.latest.actual
+ draw('events',r.latest.steps);el('tid').textContent=r.latest.trace_id
+ el('evalSummary').textContent='Equals score '+r.latest.score+' of 1 · '+window.report.spans+' total spans'
+}
+rows.forEach((r,i)=>{let b=document.createElement('button');b.textContent=r.label;b.onclick=()=>inspect(i);if(!r.first.score)b.className='miss';el('caseList').append(b)})
+inspect(rows.findIndex(r=>!r.first.score))
+</script>
+</html>

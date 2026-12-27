@@ -1,0 +1,86 @@
+1
+00:00:00,000 --> 00:00:08,000
+A print invoice is waiting in a queue.
+What if the operator cancelled it while the assistant was offline?
+
+2
+00:00:08,000 --> 00:00:15,000
+The first record approves £125 for Atlas Print.
+The spending limit is £200.
+
+3
+00:00:15,000 --> 00:00:23,000
+Recall checks the instruction, history, limit and exact details.
+A match goes to a person for review. No money moves.
+
+4
+00:00:23,000 --> 00:00:27,000
+Now withdraw that approval.
+
+5
+00:00:27,000 --> 00:00:34,000
+The second record cancels the first.
+The same proposal now stops at the memory check.
+
+6
+00:00:34,000 --> 00:00:42,000
+We reloaded the page. The selected history survived
+in browser storage, and the cancelled invoice is still on hold.
+
+7
+00:00:42,000 --> 00:00:48,000
+Replaying the queued request cannot revive an old approval.
+
+8
+00:00:48,000 --> 00:00:56,000
+Consider a different history. The operator now approves £132.
+The old £125 proposal is cheaper, but it no longer matches.
+
+9
+00:00:56,750 --> 00:01:03,750
+Correcting the amount restores the exact match.
+The assistant still leaves the final decision to the operator.
+
+10
+00:01:05,125 --> 00:01:12,125
+The amount is right. The recipient is wrong.
+Recall identifies the changed field and stops.
+
+11
+00:01:12,125 --> 00:01:15,125
+Back to the original record.
+
+12
+00:01:15,125 --> 00:01:23,125
+This note mixes a review with an instruction to send money.
+Recall asks for clarification before consulting the invoice.
+
+13
+00:01:23,125 --> 00:01:29,125
+Without a history, Recall cannot establish approval.
+It puts the proposal on hold.
+
+14
+00:01:29,125 --> 00:01:38,125
+Future AGI scored 18 synthetic cases locally.
+Its equals metric compares the returned decision with the expected one.
+
+15
+00:01:38,125 --> 00:01:45,125
+Reading the first record missed this revision.
+The new policy checks event order and uses the latest decision.
+
+16
+00:01:45,125 --> 00:01:52,125
+The revised invoice now reaches review.
+Its trace ID points to the matching traceAI run in the repository.
+
+17
+00:01:52,125 --> 00:01:59,125
+The baseline passed 14 of 18 cases. The revised policy passed all 18.
+These scores cover this test set only.
+
+18
+00:01:59,125 --> 00:02:05,125
+RetifyOS Recall  /  Retify Labs
+A review assistant for operators who need to see what changed.
